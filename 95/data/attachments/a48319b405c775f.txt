@@ -1,0 +1,1 @@
+{'new_leads': 31, 'partner_generated': 0, 'bipl_generated': 31, 'demo_scheduled_any': 12, 'demo_scheduled_same': 12}
