@@ -1,1 +1,0 @@
-All calculation checks passed
