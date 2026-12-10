@@ -1,0 +1,9 @@
+Total: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Super Admin (Me): {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Amandeep Pal: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Jyoti Chaudhary: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Mahima Samwaad: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Neha Kumari Samwaad: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Ritika Tiwari: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Sanjana Kumari: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
+Sheikh Sahil: {'attempted': '0', 'connected': '0', 'follow_up_done': '0', 'onboarding_done': '0', 'new': '0', 'closed': '0'}
