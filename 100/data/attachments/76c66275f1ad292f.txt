@@ -1,0 +1,4 @@
+new_leads: 6 -> 7 (+1)
+demo_scheduled_any: 4 -> 5 (+1)
+demo_scheduled_same: 1 -> 2 (+1)
+Report caught up after ~8s

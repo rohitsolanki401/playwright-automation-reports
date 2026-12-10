@@ -1,0 +1,15 @@
+{
+  "subscription_id": [
+    "1187494703"
+  ],
+  "payment_id": "1484420880489864704",
+  "payment_method": "netbanking",
+  "payment_gateway": "cashfree",
+  "payment_received_date": "2026-12-10 10:48:46.050057",
+  "created_at": "2026-12-10 10:47:59.396535",
+  "amount_paid": "11880.00",
+  "pending_amount": "0.00",
+  "invoice_no": null,
+  "payment_status": "Success",
+  "invoice_status": "Pending"
+}
