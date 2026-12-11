@@ -1,0 +1,12 @@
+partner_pin = -
+partner_name = Total
+total_leads = 1233
+overall_leads = 701
+overall_matured = 21
+overall_maturity_pct = 3.00%
+in_person_leads = 9
+in_person_matured = 1
+in_person_maturity_pct = 11.11%
+no_in_person_leads = 692
+no_in_person_matured = 20
+no_in_person_maturity_pct = 2.89%
