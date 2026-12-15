@@ -1,0 +1,8 @@
+0 Day: {'Total Leads': 12, 'Hot': 4, 'Warm': 8, 'Cold': 0, 'Others': 0}
+1 Day: {'Total Leads': 0, 'Hot': 0, 'Warm': 0, 'Cold': 0, 'Others': 0}
+2 Days: {'Total Leads': 0, 'Hot': 0, 'Warm': 0, 'Cold': 0, 'Others': 0}
+3 Days: {'Total Leads': 0, 'Hot': 0, 'Warm': 0, 'Cold': 0, 'Others': 0}
+4 Days: {'Total Leads': 8, 'Hot': 1, 'Warm': 7, 'Cold': 0, 'Others': 0}
+5 Days: {'Total Leads': 15, 'Hot': 2, 'Warm': 13, 'Cold': 0, 'Others': 0}
+6-10 Days: {'Total Leads': 25, 'Hot': 3, 'Warm': 22, 'Cold': 0, 'Others': 0}
+>=11 Days: {'Total Leads': 482507, 'Hot': 58558, 'Warm': 164606, 'Cold': 20797, 'Others': 238546}
