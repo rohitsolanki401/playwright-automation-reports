@@ -1,0 +1,6 @@
+================ COUNT COMPARISON ================
+Dashboard KPI Lead Count: 24501
+Leads Listing 'All' Count: 24507
+Count Difference: 6 (Tolerance: <= 245)
+Status: SYNCED (WITHIN TOLERANCE)
+==================================================

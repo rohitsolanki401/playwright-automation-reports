@@ -1,0 +1,2 @@
+2026-12-24 sameday: assigned=7 buckets=[3, 0, 0, 0, 0, 4]
+2026-12-24 overall: assigned=7 buckets=[3, 0, 0, 0, 0, 4]

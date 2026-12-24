@@ -1,0 +1,20 @@
+{
+  "event": "renew",
+  "data": [
+    {
+      "uid": 1260187,
+      "app_ecom": false,
+      "due_date": "2028-01-05",
+      "owner_partner": "110006",
+      "times_renewed": 1,
+      "variation_name": "Mobile App",
+      "last_tx_partner": "110006",
+      "subscription_id": 1260187,
+      "subscription_no": "4119846702",
+      "last_active_date": "2026-12-24T14:18:18",
+      "subscription_status": "Active",
+      "renewal_overdue_date": "2028-01-06T00:00:00",
+      "last_transaction_date": "2026-12-24T14:18:18"
+    }
+  ]
+}
